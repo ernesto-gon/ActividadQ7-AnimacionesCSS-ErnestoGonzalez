@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+GB+J+Guides:ital@0;1&display=swap');
+
+:root {
+    --tipografia1: "Playwrite GB J Guides"; /* títulos y menú */
+    --tipografia2: Verdana;                 /* texto general */
+    --margen: 20px;
+    --color: white;                         /* color del texto */
+    --color1: #C94FE8;                      /* morado del degradado */
+    --color2: #E87D4F;                      /* naranja del degradado */
+}
+
+/* Paso 4. Estilo general del body: rejilla Grid y degradado */
+body {
+    margin: 0;
+    display: grid;
+    grid-template-rows: 1fr 3fr 1fr;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: var(--color);
+    font-family: var(--tipografia2);
+    font-weight: lighter;
+    background: linear-gradient(to top, var(--color1), var(--color2)) no-repeat;
+}
+
+/* Paso 5. Maquetación de la cabecera y el menú */
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-family: var(--tipografia1);
+}
+
+h1 {
+    font-size: 50px;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--tipografia1);
+}
+
+nav a {
+    color: var(--color);
+    margin-right: var(--margen);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Paso 6. Maquetación de la sección de servicios */
+.servicios {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border: 1px solid;
+}
+
+.servicio {
+    display: flex;
+    align-items: center;
+    margin: var(--margen);
+    /* Paso 9. Estado normal y transición del resplandor */
+    text-shadow: none;
+    transition: text-shadow 1s ease;
+}
+
+
+.img-servicios {
+    max-width: 150px;
+    transition: transform 0.3s ease;
+}
+
+/* Paso 7. Primer efecto interactivo: el menú */
+nav a:hover {
+    font-weight: bold;
+}
+
+/* Paso 8. Animación principal: el logo aparece */
+@keyframes glow {
+    0% {
+        transform: scale(0.5);
+        opacity: 0.5;
+    }
+    50% {
+        transform: scale(0.75);
+        opacity: 0.75;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.logo {
+    width: 100px;
+    opacity: 0;
+    /* Versión larga de la animación:
+    animation-name: glow;
+    animation-duration: 3s;
+    animation-delay: 2s;
+    animation-iteration-count: 2;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    */
+    /* Versión abreviada: */
+    animation: glow 3s 2s 2 forwards linear;
+}
+
+/* Paso 9. Transición: resplandor amarillo al pasar el ratón por un servicio */
+.servicio:hover {
+    text-shadow: 0px 0px 10px rgba(255, 255, 0, 0.9);
+}
+
+/* Paso 10. Transformación: las imágenes crecen un 50% al pasar el ratón */
+.img-servicios:hover {
+    transform: scale(1.5);
+    box-sizing: content-box;
+}
+
+/* Paso 11. Estilo del pie de página en la vista normal */
+footer {
+    font-family: var(--tipografia1);
+    text-align: center;
+}
+
+/* Paso 11. Adaptación a pantallas de 850px o menos */
+@media (max-width: 850px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: var(--margen);
+
+        height: auto;
+        min-height: 100vh;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .servicios {
+        flex-direction: column;
+    }
+
+    footer {
+        font-size: small;
+    }
+
+    .img-servicios {
+        max-width: 100px;
+    }
+}
+
+/* Ampliación 4. Accesibilidad para usuarios sensibles al movimiento */
+@media (prefers-reduced-motion: reduce) {
+    .logo {
+        animation: none;
+        opacity: 1;
+    }
+
+    .servicio,
+    .img-servicios {
+        transition: none;
+    }
+}

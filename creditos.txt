@@ -1,0 +1,38 @@
+================================================================================
+CREDITOS DE IMAGENES - PROYECTO GUARDERÍA PASITOS (ACTIVIDAD Q7)
+================================================================================
+
+1. Archivo: logo-guarderia.png
+   Descripción: Logotipo oficial de "Guardería Pasitos" con fachada, sol y huellas de colores.
+   Autor: Ernesto González (Generación por IA)
+   Web de origen: Proyecto Guardería Pasitos / Creación propia con herramientas de diseño
+   Dimensiones: 200 x 200 px (PNG con transparencia RGBA)
+   Tamaño: 28.9 KB
+   Licencia: CC0 1.0 Universal (Dominio Público / Dedicación de uso educativo)
+
+2. Archivo: ninos.png
+   Descripción: Dos niños pequeños con mochilas, saludando con sol (mañana) y luna con reloj (tarde).
+   Representación: Servicio de Matinera y Vespertina.
+   Autor: Ernesto González (Generación por IA)
+   Web de origen: Proyecto Guardería Pasitos / Creación propia con herramientas de diseño
+   Dimensiones: 300 x 300 px (PNG con transparencia RGBA)
+   Tamaño: 88.5 KB
+   Licencia: CC0 1.0 Universal (Dominio Público / Dedicación de uso educativo)
+
+3. Archivo: guarderia.png
+   Descripción: Comedor infantil con dos niños comiendo menú adaptado y educadora sirviendo fruta.
+   Representación: Servicio de Comedor con Adaptaciones.
+   Autor: Ernesto González (Generación por IA)
+   Web de origen: Proyecto Guardería Pasitos / Creación propia con herramientas de diseño
+   Dimensiones: 300 x 300 px (PNG con transparencia RGBA)
+   Tamaño: 101.1 KB
+   Licencia: CC0 1.0 Universal (Dominio Público / Dedicación de uso educativo)
+
+4. Archivo: consulta-pediatrica.png
+   Descripción: Consulta pediátrica a distancia en el aula con tablet, educadora, niño y doctora online.
+   Representación: Servicio de Pediatría Online.
+   Autor: Ernesto González (Generación por IA)
+   Web de origen: Proyecto Guardería Pasitos / Creación propia con herramientas de diseño
+   Dimensiones: 300 x 300 px (PNG con transparencia RGBA)
+   Tamaño: 84.2 KB
+   Licencia: CC0 1.0 Universal (Dominio Público / Dedicación de uso educativo)
